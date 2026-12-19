@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aditya Bolgamwar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background: linear-gradient(135deg, #141e50, #6a11cb);
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px 15px;
+        }
+        h1 {
+            font-size: 38px;
+        }
+        p {
+            font-size: 19px;
+            line-height: 1.6;
+        }
+        a {
+            color: white;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Aditya Bolgamwar</h1>
+    <p>Welcome to my personal website!</p>
+    <p>Explore knowledge, technology,
+    creativity and interesting facts.</p>
+    <a href="index.html">Back to Home</a>
+</body>
+</html>
